@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://demo.realworld.show",
+      "localStorage": [
+        {
+          "name": "jwtToken",
+          "value": "token_4d64839c289f3faa80eacd7850a2855a"
+        }
+      ]
+    }
+  ]
+}

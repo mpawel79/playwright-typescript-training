@@ -34,6 +34,16 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
+    { name : 'setup', testMatch: /.*\.setup\.ts/ ,  timeout: 60 * 1000,  },
+    {
+       name: 'chronium_auth', testMatch: /.*\.spec\.ts/,  timeout: 60 * 1000,
+        use: { 
+          ...devices['Desktop Chrome'],
+          storageState: '.auth/user.json'
+        },
+        dependencies: ['setup']
+    },
+
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
